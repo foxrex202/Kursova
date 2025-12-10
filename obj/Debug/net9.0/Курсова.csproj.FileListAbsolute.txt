@@ -1,0 +1,14 @@
+C:\Users\foxrex202\Desktop\Курсова\bin\Debug\net9.0\Курсова.exe
+C:\Users\foxrex202\Desktop\Курсова\bin\Debug\net9.0\Курсова.deps.json
+C:\Users\foxrex202\Desktop\Курсова\bin\Debug\net9.0\Курсова.runtimeconfig.json
+C:\Users\foxrex202\Desktop\Курсова\bin\Debug\net9.0\Курсова.dll
+C:\Users\foxrex202\Desktop\Курсова\bin\Debug\net9.0\Курсова.pdb
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.AssemblyInfoInputs.cache
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.AssemblyInfo.cs
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.csproj.CoreCompileInputs.cache
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.dll
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\refint\Курсова.dll
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.pdb
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\Курсова.genruntimeconfig.cache
+C:\Users\foxrex202\Desktop\Курсова\obj\Debug\net9.0\ref\Курсова.dll
